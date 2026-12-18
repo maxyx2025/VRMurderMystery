@@ -55,12 +55,4 @@ gradle --no-daemon assembleRelease
 | 右手 B | 点一下开系统设置，按住半秒开动作面板 |
 | 右手 A | 跳 |
 
-## 维护
 
-本仓库的内容由工具生成，不要直接手改 `unityLibrary/` 里的文件。更新版本的流程：
-
-1. 在 Unity 工程里修改并提高版本号。
-2. 用 PICO 官方的 VibeLab 导出脚本重新导出到本仓库（会替换除 `.git` 以外的全部内容）。
-3. 重新生成 PICO 分层图标：`pico-cli project icon create --dir . --target-module :launcher --image <图标> --format json`。
-4. 放回 `vibelab.yaml` 和本文件，在根目录按上面的命令编译一遍确认通过。
-5. 提交并推送，把新的 Commit ID 交给 VibeLab。
