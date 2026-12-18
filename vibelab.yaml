@@ -4,6 +4,7 @@
 app:
   # Optional: auto-filled by `add` (positive integer App ID when bound to an existing app)
   # Required, max 50 characters
+  id: "7720694787120316466"
   name: "VR剧本杀（VRMurderMystery）"
   # Required, max 80 characters
   slogan: "戴上头显，和朋友同处一室，用语音、线索和剧本演一场完整的剧本杀。"
@@ -32,7 +33,7 @@ app:
   #   - vibelab_server_vibe_app_tag_action_shooter (动作射击)
   #   - vibelab_server_vibe_app_tag_competitive (竞技娱乐)
   #   - vibelab_server_all_apps_type_other (其他)
-  tags: [vibelab_server_vibe_app_tag_role_playing]
+  tags: [ vibelab_server_vibe_app_tag_role_playing ]
   # Required: game | application
   category: "game"
   # Required: JPG/PNG, 1024x1024, <= 4MB (or uri:<remote_uri>)
@@ -40,7 +41,7 @@ app:
   # Required: JPG/PNG, 2560x1440, <= 5MB (or uri:<remote_uri>)
   landscape: "assets/landscape.jpg"
   # Required: 1-7 images, JPG/PNG, 2560x1440, <= 5MB each (or uri:<remote_uri>)
-  detail_images: 
+  detail_images:
     - "assets/detail-1.jpg"
     - "assets/detail-2.jpg"
     - "assets/detail-3.jpg"
@@ -70,7 +71,7 @@ build:
   # Required: https://github.com/<owner>/<repo>
   repo_url: "https://github.com/maxyx2025/VRMurderMystery"
   # Required: public | private
-  repo_visibility: "private"
+  repo_visibility: "public"
   # Optional: 40-char non-zero hex commit SHA (omit to use local git HEAD)
   # commit_sha: ""
   # Required: android_spatial | unity | ue | godot | custom (max 20 characters)
@@ -80,6 +81,6 @@ build:
   # Required: AI model name used during development
   ai_model: "Claude Fable 5.2, Claude Opus 5.5"
   # Required: at least 1 of body_tracking | hand_tracking | eye_tracking | expression_simulation | avatar | mixed_reality | mixed_reality_capture | controller_support | none (none cannot be combined with others)
-  features: [controller_support]
+  features: [ controller_support ]
   # Optional: 0-3 unique teammate names, max 20 characters each
   teammates: []
