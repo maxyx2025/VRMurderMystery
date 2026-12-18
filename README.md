@@ -6,6 +6,7 @@
 - 版本：V1.0.0
 - 引擎：Unity 6（6000.3.14f1），URP，OpenXR + PICO Unity SDK
 - 联机：Mirror；语音：Dissonance；虚拟形象：VRM
+- 开发者：学生个人开发，来自日本大阪大学
 
 ## 这个仓库是什么
 
